@@ -29,3 +29,37 @@ console.log(booleanisloggedin);
  let stringNumber = String(someNumber)
  console.log(stringNumber);
  console.log(typeof stringNumber);
+
+ //****************************** OPERATIONS ********************** */
+
+ // console.log(2+2);
+// console.log(2-2);
+// console.log(2*2);
+// console.log(2**3); .. 2 ka power 3
+// console.log(2/3);
+// console.log(2%3);
+
+
+
+/*let str1 = "hello"
+let str2 = " hitesh"
+
+let str3 = str1 + str2
+console.log(str3);*/
+
+
+
+/*console.log("1" + 2);
+console.log(1 + "2");
+console.log("1" + 2 + 2);
+console.log(1 + 2 + "2");
+
+console.log( (3 + 4) * 5 % 3);*/
+
+
+// some moree tricky conversions that we shouldnt use in general
+
+let gamecounter=100;
+gamecounter++;//postfix
+++gamecounter;//prefix.. now the difference btn both if it
+console.log(gamecounter);
