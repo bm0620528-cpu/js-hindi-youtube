@@ -1,5 +1,7 @@
 // 1. primitives datatypes and their types
 
+const { captureOwnerStack } = require("react");
+
 //7 TYPES: string ,number,boolean,null,undefined,symbol,Bigint
 
 //** Jva script is dynamically type language */
@@ -40,3 +42,7 @@ const myFunction = function(){
 console.log(typeof anotherId);
 
 // https://262.ecma-international.org/5.1/#sec-11.4.3
+
+
+//+++++++++++++++++++++++++++++++++++++++++++++
+// 
